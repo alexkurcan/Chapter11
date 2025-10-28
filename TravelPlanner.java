@@ -1,4 +1,3 @@
-import java.util.*;
 /*
  * Name: TravelPlanner.java
  * Purpose: This program defines classes to represent flights and itineraries. It calculates total travel time and total flight time for a given itinerary.
@@ -6,7 +5,7 @@ import java.util.*;
  * Date: 20/18/2025
  */
 
-
+import java.util.*;
 // Main class to manage travel planning
 public class TravelPlanner {
 
